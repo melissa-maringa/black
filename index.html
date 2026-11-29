@@ -3,343 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Black Friday Melissa - Maringá Park</title>
+    <title>Em Atualização - Clube Melissa Maringá Park</title>
     <style>
         :root {
-            --bf-black: #000000;
-            --bf-yellow: #ffcc00;
-            --bf-red: #ff3b30;
-            --melissa-bg: #f2f3f5;
-            --melissa-card: #ffffff;
+            --melissa-pink: #e6007e;
+            --festive-gold: #d4af37;
+            --bg-page: #f5f3f7;
+            --card-bg: #ffffff;
             --text-dark: #1a1a1a;
+            --text-muted: #555555;
             --whatsapp-green: #25D366;
-            --save-green: #15803d;
         }
 
         *, *::before, *::after { box-sizing: border-box; }
 
         body {
             margin: 0;
-            background-color: var(--melissa-bg);
+            min-height: 100vh;
+            background: linear-gradient(160deg, #fff5fa 0%, #f2f3f5 60%, #fdf8ec 100%);
             color: var(--text-dark);
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            padding-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem 1rem;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* Header Black Friday */
-        .header-box {
-            background-color: var(--bf-black);
-            padding: 1.75rem 1rem 1.25rem 1rem;
+        .maintenance-card {
+            background-color: var(--card-bg);
+            width: 100%;
+            max-width: 440px;
+            border-radius: 20px;
+            padding: 2.25rem 1.5rem 2rem 1.5rem;
             text-align: center;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--melissa-pink);
             position: relative;
-            z-index: 10;
-            border-bottom: 3px solid var(--bf-yellow);
-        }
-
-        .promo-pill-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background-color: var(--bf-red);
-            color: #ffffff;
-            font-weight: 900;
-            font-size: 0.78rem;
-            padding: 0.35rem 1.1rem;
-            border-radius: 50px;
-            text-transform: uppercase;
-            margin-bottom: 0.85rem;
-            animation: pulse 1.5s infinite;
-            letter-spacing: 1px;
-            box-shadow: 0 0 15px rgba(255, 59, 48, 0.5);
-        }
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.06); }
-            100% { transform: scale(1); }
+            overflow: hidden;
         }
 
         .brand-melissa-text {
-            font-size: 3rem;
+            font-size: 2.8rem;
             font-weight: 900;
-            color: #ffffff;
+            color: var(--text-dark);
             letter-spacing: -1.5px;
             line-height: 1;
             margin: 0;
             text-transform: lowercase;
         }
 
-        .header-subtitle {
-            color: var(--bf-yellow);
-            font-weight: 800;
-            font-size: 0.88rem;
-            letter-spacing: 1px;
-            margin: 0.45rem 0 0 0;
-            text-transform: uppercase;
-        }
-
-        .trust-strip {
-            margin-top: 0.9rem;
-            padding-top: 0.75rem;
-            border-top: 1px solid #222;
-            color: #e5e5e5;
-            font-size: 0.76rem;
-            font-weight: 600;
-            line-height: 1.4;
-        }
-        .trust-strip span { color: var(--bf-yellow); font-weight: 800; }
-
-        /* Barra Fixa Exclusiva de Numerações */
-        .category-wrapper {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background-color: var(--bf-black);
-            padding: 0.65rem 0;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-            border-bottom: 1px solid #222;
-        }
-
-        .size-nav-shell {
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 0 0.5rem;
-        }
-
-        .scroll-arrow {
-            background-color: #222222;
-            color: var(--bf-yellow);
-            border: 1px solid #3a3a3a;
-            border-radius: 8px;
-            width: 30px;
-            height: 32px;
-            font-size: 1.25rem;
-            font-weight: 900;
-            line-height: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            flex-shrink: 0;
-            padding: 0 0 2px 0;
-        }
-        .scroll-arrow:active {
-            background-color: var(--bf-yellow);
-            color: var(--bf-black);
-        }
-
-        .size-filter-container {
-            display: flex;
-            gap: 7px;
-            overflow-x: auto;
-            scrollbar-width: none;
-            scroll-behavior: smooth;
-            align-items: center;
-            flex: 1;
-            padding: 2px 0;
-        }
-        .size-filter-container::-webkit-scrollbar { display: none; }
-
-        .size-filter-label {
-            color: var(--bf-yellow);
-            font-size: 0.74rem;
-            font-weight: 900;
-            text-transform: uppercase;
-            white-space: nowrap;
-            margin-right: 2px;
-        }
-
-        .btn-size-filter {
-            background-color: #1f1f1f;
-            color: #dddddd;
-            border: 1px solid #3a3a3a;
-            border-radius: 50px;
-            padding: 0.38rem 0.85rem;
-            font-size: 0.82rem;
+        .brand-subtitle {
+            color: #666666;
             font-weight: 700;
-            white-space: nowrap;
-            cursor: pointer;
-            transition: background-color 0.15s ease, color 0.15s ease;
-        }
-        .btn-size-filter:hover {
-            border-color: var(--bf-yellow);
-        }
-        .btn-size-filter.active {
-            background-color: var(--bf-yellow);
-            color: var(--bf-black);
-            border-color: var(--bf-yellow);
-            font-weight: 900;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 0.35rem 0 1.4rem 0;
         }
 
-        /* No computador, mostra todos os números organizados em linhas sem precisar deslizar */
-        @media (min-width: 768px) {
-            .scroll-arrow { display: none; }
-            .size-filter-container {
-                flex-wrap: wrap;
-                justify-content: center;
-                overflow-x: visible;
-                padding: 0.15rem 1rem;
-            }
-        }
-
-        /* Grid de Produtos */
-        .product-grid {
-            width: 100%;
-            max-width: 960px;
-            margin: 1.25rem auto 0 auto;
-            padding: 0 0.75rem;
-        }
-
-        .product-card {
-            background-color: var(--melissa-card);
-            border-radius: 12px;
-            overflow: hidden;
-            margin-bottom: 1.25rem;
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-            position: relative;
-            border: 1px solid #eaeaea;
-            content-visibility: auto;
-            contain-intrinsic-size: 540px;
-        }
-
-        .discount-badge {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            background-color: var(--bf-black);
-            color: var(--bf-yellow);
-            font-weight: 900;
-            font-size: 0.88rem;
-            padding: 0.38rem 0.75rem;
-            border-radius: 8px;
-            z-index: 2;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-            letter-spacing: -0.5px;
-            border: 1px solid var(--bf-yellow);
+        .status-pill {
             display: inline-flex;
             align-items: center;
-            gap: 5px;
-        }
-
-        .scarcity-badge {
-            position: absolute;
-            top: 12px;
-            left: 12px;
-            background-color: var(--bf-red);
-            color: #ffffff;
-            font-weight: 900;
-            font-size: 0.72rem;
-            padding: 0.32rem 0.65rem;
-            border-radius: 6px;
-            z-index: 2;
-            text-transform: uppercase;
-            letter-spacing: 0.4px;
-            box-shadow: 0 3px 8px rgba(255, 59, 48, 0.4);
-        }
-
-        .img-container {
-            width: 100%;
-            padding-top: 100%;
-            position: relative;
-            background-color: #f8f8f8;
-        }
-
-        .product-img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .product-info { padding: 1rem; }
-
-        .product-title {
-            font-size: 1.1rem;
-            font-weight: 800;
-            color: var(--text-dark);
-            margin: 0 0 0.35rem 0;
-            line-height: 1.2;
-        }
-
-        .price-container {
-            display: flex;
-            align-items: baseline;
-            gap: 8px;
-            margin-bottom: 0.2rem;
-        }
-
-        .price-old {
-            color: #999;
-            text-decoration: line-through;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin: 0;
-        }
-
-        .price-new {
-            color: var(--bf-black);
-            font-size: 1.8rem;
-            font-weight: 900;
-            margin: 0;
-            letter-spacing: -1px;
-        }
-
-        .savings-text {
-            font-size: 0.78rem;
-            font-weight: 800;
-            color: var(--save-green);
-            margin-bottom: 0.65rem;
-        }
-
-        .sizes-box {
-            background-color: #fff9e6;
-            border: 1px dashed var(--bf-yellow);
-            border-radius: 8px;
-            padding: 0.6rem;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
-
-        .sizes-label {
-            font-size: 0.68rem;
-            color: #666;
-            font-weight: 800;
-            text-transform: uppercase;
-            display: block;
-            margin-bottom: 0.4rem;
-        }
-
-        .sizes-pills {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
             gap: 6px;
+            background: linear-gradient(90deg, var(--melissa-pink) 0%, #c8006d 100%);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.75rem;
+            padding: 0.4rem 1.1rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 1.4rem;
+            box-shadow: 0 4px 12px rgba(230, 0, 126, 0.25);
         }
 
-        .size-pill {
-            background-color: #ffffff;
-            color: var(--bf-black);
-            border: 1.5px solid #d4b22c;
-            border-radius: 6px;
-            padding: 0.3rem 0.65rem;
-            font-size: 0.92rem;
+        .icon-circle {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 1.2rem auto;
+            border-radius: 50%;
+            background-color: #fff8e6;
+            border: 2px dashed var(--festive-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--melissa-pink);
+        }
+
+        h2.main-title {
+            font-size: 1.45rem;
             font-weight: 900;
-            cursor: pointer;
-            transition: all 0.15s ease;
+            color: var(--text-dark);
+            margin: 0 0 0.75rem 0;
+            line-height: 1.25;
         }
 
-        .size-pill.selected {
-            background-color: var(--bf-black);
-            color: var(--bf-yellow);
-            border-color: var(--bf-black);
-            transform: scale(1.05);
+        p.desc-text {
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            margin: 0 0 1rem 0;
+        }
+
+        .highlight-box {
+            background-color: #fdf6f9;
+            border: 1px solid #f7d6e6;
+            border-radius: 12px;
+            padding: 0.9rem 1rem;
+            margin: 1.2rem 0 1.5rem 0;
+            font-size: 0.88rem;
+            color: #333333;
+            line-height: 1.45;
+        }
+        .highlight-box b {
+            color: var(--melissa-pink);
         }
 
         .btn-whatsapp {
@@ -347,8 +126,8 @@
             color: #ffffff;
             font-size: 1rem;
             font-weight: 900;
-            border-radius: 8px;
-            padding: 0.9rem;
+            border-radius: 50px;
+            padding: 0.95rem 1.2rem;
             text-align: center;
             text-decoration: none;
             display: flex;
@@ -356,92 +135,76 @@
             justify-content: center;
             gap: 8px;
             width: 100%;
-            border: none;
-            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            box-shadow: 0 6px 15px rgba(37, 211, 102, 0.32);
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
+            transition: transform 0.15s ease, background-color 0.15s ease;
         }
         .btn-whatsapp:active {
             transform: scale(0.98);
             background-color: #1ebc57;
         }
 
-        .status-msg {
-            text-align: center;
-            margin-top: 2rem;
-            width: 100%;
-            font-weight: 700;
-            grid-column: 1 / -1;
-        }
-
-        .legal-box {
-            background-color: var(--bf-black);
-            padding: 1.5rem 1rem;
-            color: #888;
-            font-size: 0.75rem;
-            text-align: center;
+        .store-info {
+            margin-top: 1.4rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eeeeee;
+            font-size: 0.8rem;
+            color: #777777;
             line-height: 1.5;
-            margin-top: 2rem;
-            border-top: 2px solid #222;
         }
-        .legal-box b { color: var(--bf-yellow); }
-
-        @media (min-width: 576px) {
-            .product-grid {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 15px;
-            }
-            .product-card { margin-bottom: 0; }
+        .store-info b {
+            color: var(--text-dark);
         }
     </style>
 </head>
 <body>
 
-    <header class="header-box">
-        <div class="promo-pill-badge">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-            BLACK FRIDAY WHATSAPP
-        </div>
+    <main class="maintenance-card">
         <h1 class="brand-melissa-text">melissa</h1>
-        <h2 class="header-subtitle">Maringá Park • Ofertas Exclusivas</h2>
-        
-        <div class="trust-strip">
-            <span>📍</span> Retire no Maringá Park &nbsp;•&nbsp; <span>🛵</span> Entrega na região &nbsp;•&nbsp; <span>💳</span> Pix e Cartão
+        <p class="brand-subtitle">Clube Melissa Maringá Park</p>
+
+        <div class="status-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+            Catálogo em Atualização
         </div>
-    </header>
 
-    <div class="category-wrapper">
-        <div class="size-nav-shell">
-            <button type="button" class="scroll-arrow" onclick="scrollSizes(-180)" aria-label="Rolar para esquerda">&#8249;</button>
-            <div class="size-filter-container" id="sizeFilterBar"></div>
-            <button type="button" class="scroll-arrow" onclick="scrollSizes(180)" aria-label="Rolar para direita">&#8250;</button>
+        <div class="icon-circle" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                <rect x="2" y="7" width="20" height="5"></rect>
+                <line x1="12" y1="22" x2="12" y2="7"></line>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+            </svg>
         </div>
-    </div>
 
-    <div class="product-grid" id="productGrid">
-        <p class="status-msg">Carregando as ofertas de Black Friday...</p>
-    </div>
+        <h2 class="main-title">Nossa Black Friday encerrou!</h2>
 
-    <div id="loadSentinel" style="height: 20px; width: 100%;"></div>
+        <p class="desc-text">
+            Obrigado a todas que aproveitaram nossas ofertas! Agora estamos nos bastidores preparando uma seleção especial para o <b>Natal e Ano Novo</b>. ✨
+        </p>
 
-    <footer class="legal-box">
-        <b>⚠️ ESTOQUE LIMITADÍSSIMO!</b><br>
-        Os preços de Black Friday podem esgotar a qualquer momento. Venda sujeita à disponibilidade de numeração na hora do atendimento pelo WhatsApp.
-    </footer>
+        <div class="highlight-box">
+            Quer receber as <b>novidades de fim de ano</b> em primeira mão ou consultar algum modelo disponível na loja?
+        </div>
+
+        <a id="waLink" href="#" target="_blank" rel="noopener" class="btn-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.04c-.24.68-1.41 1.3-1.96 1.38-.51.07-1.16.1-1.87-.12-.44-.14-1-.33-1.71-.64-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.05-2.49c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.26.62.88 2.14.95 2.3.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.14 1.01 2.09 1.33 2.39 1.48.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4z"/></svg>
+            Falar com o Léo no WhatsApp
+        </a>
+
+        <div class="store-info">
+            <b>📍 Clube Melissa Maringá Park</b><br>
+            Em breve o novo catálogo estará no ar!
+        </div>
+    </main>
 
     <script>
         const whatsappNumber = "554499814406";
         
-        // Cole seu ID do Google Analytics aqui dentro das aspas (Ex: "G-58F0DVTMVF")
-        const GA_ID = ""; 
-
-        const BATCH_SIZE = 20;
-
-        let products = [];
-        let selectedFilterSize = 'todos';
-        let currentFiltered = [];
-        let renderedCount = 0;
+        // Se quiser continuar medindo os acessos no Analytics, cole seu ID G-... abaixo
+        const GA_ID = "";
 
         if (GA_ID && GA_ID.startsWith("G-")) {
             const s = document.createElement("script");
@@ -454,262 +217,14 @@
             gtag('config', GA_ID);
         }
 
-        function trackEvent(eventName, params) {
-            if (typeof window.gtag === 'function') {
-                window.gtag('event', eventName, params);
+        const msg = "Oi Léo! Tudo bem? Vi que o catálogo está em atualização para o Natal e Ano Novo e gostaria de saber das novidades!";
+        const waBtn = document.getElementById("waLink");
+        waBtn.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
+
+        waBtn.addEventListener("click", () => {
+            if (typeof window.gtag === "function") {
+                window.gtag("event", "clique_whatsapp_manutencao");
             }
-        }
-
-        const ICON_TAG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58s1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>';
-        const ICON_WHATSAPP = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.04c-.24.68-1.41 1.3-1.96 1.38-.51.07-1.16.1-1.87-.12-.44-.14-1-.33-1.71-.64-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.05-2.49c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.26.62.88 2.14.95 2.3.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.14 1.01 2.09 1.33 2.39 1.48.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.17 1.4z"/></svg>';
-
-        const PLACEHOLDER_SVG = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
-            '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500"><rect width="500" height="500" fill="#eeeeee"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#999999" font-family="Arial, sans-serif" font-size="28" font-weight="bold">Melissa</text></svg>'
-        );
-
-        function formatMoney(value) { return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); }
-        function calculateDiscount(oldP, newP) { return Math.round(((oldP - newP) / oldP) * 100); }
-        function escapeHtml(str) {
-            return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-        }
-
-        function parseSizes(sizesStr) {
-            return (sizesStr || '')
-                .split(/[,|]/)
-                .map(s => s.trim())
-                .filter(s => s !== '');
-        }
-
-        function getWhatsAppLink(product, chosenSize = '') {
-            const tituloLimpo = product.title.trim();
-            const listaTamanhos = parseSizes(product.sizes);
-
-            let finalSize = chosenSize;
-            if (!finalSize && listaTamanhos.length === 1 && !listaTamanhos[0].toLowerCase().includes('consulte')) {
-                finalSize = listaTamanhos[0];
-            }
-
-            let linhaTamanho = '';
-            if (finalSize) {
-                linhaTamanho = `\nTamanho: *${finalSize.toUpperCase() === 'UN' ? 'Único' : finalSize}*`;
-            }
-
-            const text = `Oi Léo! Tudo bem? Vi as ofertas de *Black Friday* e quero verificar a disponibilidade deste modelo:\n\n*${tituloLimpo}*${linhaTamanho}\nPor: *${formatMoney(product.pricePromo)}*`;
-            return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
-        }
-
-        function shuffleArray(array) {
-            let currentIndex = array.length, randomIndex;
-            while (currentIndex !== 0) {
-                randomIndex = Math.floor(Math.random() * currentIndex);
-                currentIndex--;
-                [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
-            }
-            return array;
-        }
-
-        function sortSizes(sizesArr) {
-            return sizesArr.sort((a, b) => {
-                if (a.toUpperCase() === 'UN') return 1;
-                if (b.toUpperCase() === 'UN') return -1;
-                const numA = parseInt(a, 10) || 999;
-                const numB = parseInt(b, 10) || 999;
-                if (numA !== numB) return numA - numB;
-                return a.localeCompare(b);
-            });
-        }
-
-        function scrollSizes(amount) {
-            document.getElementById('sizeFilterBar').scrollBy({ left: amount, behavior: 'smooth' });
-        }
-
-        // Monta a barra de numerações uma única vez após carregar o JSON
-        function buildSizeFilterBar(allItems) {
-            const bar = document.getElementById('sizeFilterBar');
-            const sizeSet = new Set();
-
-            allItems.forEach(p => {
-                parseSizes(p.sizes).forEach(s => {
-                    if (!s.toLowerCase().includes('consulte')) {
-                        sizeSet.add(s);
-                    }
-                });
-            });
-
-            const sortedSizes = sortSizes(Array.from(sizeSet));
-            let html = '<span class="size-filter-label">Seu nº:</span>';
-            html += `<button type="button" class="btn-size-filter active" data-size="todos" onclick="filterBySize('todos')">Todos</button>`;
-
-            sortedSizes.forEach(sz => {
-                const label = sz.toUpperCase() === 'UN' ? 'Único' : sz;
-                html += `<button type="button" class="btn-size-filter" data-size="${escapeHtml(sz)}" onclick="filterBySize('${escapeHtml(sz)}')">${escapeHtml(label)}</button>`;
-            });
-
-            bar.innerHTML = html;
-        }
-
-        function selectCardSize(btn, size) {
-            const card = btn.closest('.product-card');
-            const allPills = card.querySelectorAll('.size-pill');
-            const wasSelected = btn.classList.contains('selected');
-
-            allPills.forEach(p => p.classList.remove('selected'));
-
-            let newSize = '';
-            if (!wasSelected) {
-                btn.classList.add('selected');
-                newSize = size;
-            }
-            card.dataset.selectedSize = newSize;
-
-            const prodIndex = parseInt(card.dataset.prodIndex, 10);
-            const product = currentFiltered[prodIndex];
-            const waBtn = card.querySelector('.btn-whatsapp');
-            if (product && waBtn) {
-                waBtn.href = getWhatsAppLink(product, newSize);
-            }
-        }
-
-        function handleWaClick(btn) {
-            const card = btn.closest('.product-card');
-            const prodIndex = parseInt(card.dataset.prodIndex, 10);
-            const product = currentFiltered[prodIndex];
-            if (!product) return;
-
-            const chosenSize = card.dataset.selectedSize || (parseSizes(product.sizes).length === 1 ? parseSizes(product.sizes)[0] : 'nao_escolhido');
-            trackEvent('clique_whatsapp', {
-                produto: product.title,
-                referencia: product.reference,
-                tamanho: chosenSize,
-                preco: product.pricePromo
-            });
-        }
-
-        function loadMoreProducts() {
-            if (renderedCount >= currentFiltered.length) return;
-
-            const grid = document.getElementById('productGrid');
-            const nextBatch = currentFiltered.slice(renderedCount, renderedCount + BATCH_SIZE);
-            let batchHtml = '';
-
-            nextBatch.forEach((product, idx) => {
-                const prodIndex = renderedCount + idx;
-                const discount = calculateDiscount(product.priceOriginal, product.pricePromo);
-                const savings = product.priceOriginal - product.pricePromo;
-                const imgName = product.imageFile || product.reference;
-                const listaTamanhos = parseSizes(product.sizes);
-                const isSingleSize = listaTamanhos.length === 1 && !listaTamanhos[0].toLowerCase().includes('consulte');
-                const isLastShoeSize = isSingleSize && listaTamanhos[0].toUpperCase() !== 'UN';
-
-                let preSelectedSize = '';
-                if (selectedFilterSize !== 'todos' && listaTamanhos.includes(selectedFilterSize)) {
-                    preSelectedSize = selectedFilterSize;
-                } else if (isSingleSize) {
-                    preSelectedSize = listaTamanhos[0];
-                }
-
-                const sizesPillsHtml = listaTamanhos.map(sz => {
-                    const label = sz.toUpperCase() === 'UN' ? 'Único' : sz;
-                    const activeClass = (sz === preSelectedSize) ? 'selected' : '';
-                    return `<button type="button" class="size-pill ${activeClass}" onclick="selectCardSize(this, '${escapeHtml(sz)}')">${escapeHtml(label)}</button>`;
-                }).join('');
-
-                const scarcityHtml = isLastShoeSize ? '<div class="scarcity-badge">🔥 Último Número</div>' : '';
-                const savingsHtml = savings > 1 ? `<div class="savings-text">💰 Você economiza ${formatMoney(savings)}</div>` : '';
-                const sizesLabelText = isSingleSize ? 'Último disponível (já vai na msg):' : 'Toque no seu nº e chame no Zap:';
-
-                batchHtml += `
-                    <div class="product-card" data-prod-index="${prodIndex}" data-selected-size="${escapeHtml(preSelectedSize)}">
-                        ${scarcityHtml}
-                        <div class="discount-badge">${ICON_TAG} ${discount}% OFF</div>
-                        <div class="img-container">
-                            <img src="img/${imgName}.webp" alt="${escapeHtml(product.title)}" class="product-img" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_SVG;">
-                        </div>
-                        <div class="product-info">
-                            <h3 class="product-title">${escapeHtml(product.title)}</h3>
-                            <div class="price-container">
-                                <p class="price-new">${formatMoney(product.pricePromo)}</p>
-                                <p class="price-old">${formatMoney(product.priceOriginal)}</p>
-                            </div>
-                            ${savingsHtml}
-                            <div class="sizes-box">
-                                <span class="sizes-label">${sizesLabelText}</span>
-                                <div class="sizes-pills">${sizesPillsHtml}</div>
-                            </div>
-                            <a href="${getWhatsAppLink(product, preSelectedSize)}" target="_blank" rel="noopener" class="btn-whatsapp" onclick="handleWaClick(this)">
-                                ${ICON_WHATSAPP} Quero no WhatsApp
-                            </a>
-                        </div>
-                    </div>
-                `;
-            });
-
-            grid.insertAdjacentHTML('beforeend', batchHtml);
-            renderedCount += nextBatch.length;
-        }
-
-        function applyFilters() {
-            const finalItems = (selectedFilterSize === 'todos')
-                ? products
-                : products.filter(p => parseSizes(p.sizes).includes(selectedFilterSize));
-
-            const grid = document.getElementById('productGrid');
-            grid.innerHTML = '';
-            renderedCount = 0;
-
-            if (finalItems.length === 0) {
-                currentFiltered = [];
-                grid.innerHTML = '<p class="status-msg">Nenhum produto disponível neste número.</p>';
-                return;
-            }
-
-            currentFiltered = shuffleArray([...finalItems]);
-            loadMoreProducts();
-        }
-
-        function filterBySize(size) {
-            selectedFilterSize = (selectedFilterSize === size && size !== 'todos') ? 'todos' : size;
-
-            // Atualiza visualmente qual número está selecionado sem resetar o scroll da barra
-            document.querySelectorAll('#sizeFilterBar .btn-size-filter').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.size === selectedFilterSize);
-            });
-
-            trackEvent('filtro_tamanho', { tamanho: selectedFilterSize });
-            applyFilters();
-
-            window.scrollTo({ top: document.querySelector('.category-wrapper').offsetTop, behavior: 'smooth' });
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            // Permite deslizar a barra de números com a rodinha do mouse em telas pequenas no PC
-            const sizeBar = document.getElementById('sizeFilterBar');
-            sizeBar.addEventListener('wheel', (e) => {
-                if (sizeBar.scrollWidth > sizeBar.clientWidth && e.deltaY !== 0) {
-                    e.preventDefault();
-                    sizeBar.scrollLeft += e.deltaY;
-                }
-            }, { passive: false });
-
-            const sentinel = document.getElementById('loadSentinel');
-            const observer = new IntersectionObserver((entries) => {
-                if (entries[0].isIntersecting) {
-                    loadMoreProducts();
-                }
-            }, { rootMargin: '400px' });
-            observer.observe(sentinel);
-
-            fetch('produtos.json')
-                .then(res => res.json())
-                .then(data => {
-                    products = data;
-                    buildSizeFilterBar(products);
-                    applyFilters();
-                })
-                .catch(e => {
-                    console.log('Erro ao carregar o JSON.', e);
-                    document.getElementById('productGrid').innerHTML = '<p class="status-msg">Erro ao carregar as ofertas. Tente recarregar a página.</p>';
-                });
         });
     </script>
 </body>
