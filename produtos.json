@@ -193,7 +193,7 @@
     "title": "Melissa Fever Ad (preto/bronze)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "33/34, 36, 37, 38",
+    "sizes": "33/34, 36, 37",
     "reference": "38079",
     "imageFile": "38079-preto-bronze"
   },
@@ -292,7 +292,7 @@
     "title": "Melissa Free Thong Low Ad (preto)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "36, 37, 38",
+    "sizes": "36, 38",
     "reference": "37956",
     "imageFile": "37956-preto"
   },
@@ -400,7 +400,7 @@
     "title": "Melissa Beach Slide Bold Ad (preto)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "37, 38",
+    "sizes": "36, 37",
     "reference": "36883",
     "imageFile": "36883-preto"
   },
@@ -490,7 +490,7 @@
     "title": "Melissa Flowing Slide + Toy Story Ad (rosa)",
     "priceOriginal": 239.9,
     "pricePromo": 119.9,
-    "sizes": "35, 36, 37",
+    "sizes": "35, 36",
     "reference": "38088",
     "imageFile": "38088-rosa"
   },
@@ -553,7 +553,7 @@
     "title": "Melissa Possession Slip Ad (bege Fosco)",
     "priceOriginal": 219.9,
     "pricePromo": 109.9,
-    "sizes": "36, 37, 38",
+    "sizes": "36, 37",
     "reference": "37950",
     "imageFile": "37950-bege-fosco"
   },
@@ -715,7 +715,7 @@
     "title": "Mini Melissa Starry Bb (lilas Perolado)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "17/18, 20/21, 26/27",
+    "sizes": "20/21, 26/27",
     "reference": "38051",
     "imageFile": "38051-lilas-perolado"
   },
@@ -781,6 +781,15 @@
     "sizes": "35, 37",
     "reference": "38106",
     "imageFile": "38106-bege"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa City Platform Ad (preto)",
+    "priceOriginal": 299.9,
+    "pricePromo": 149.9,
+    "sizes": "36",
+    "reference": "38106",
+    "imageFile": "38106-preto"
   },
   {
     "category": "adulto",
@@ -991,15 +1000,6 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Pulse Ad (bege)",
-    "priceOriginal": 299.9,
-    "pricePromo": 149.9,
-    "sizes": "37",
-    "reference": "36854",
-    "imageFile": "36854-bege"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Pump Platform Ad (bege)",
     "priceOriginal": 319.9,
     "pricePromo": 159.9,
@@ -1192,7 +1192,7 @@
     "title": "Melissa Yura Platform Ad (marrom/preto)",
     "priceOriginal": 319.9,
     "pricePromo": 159.9,
-    "sizes": "37, 39/40",
+    "sizes": "35, 36, 37, 39/40",
     "reference": "38131",
     "imageFile": "38131-marrom-preto"
   },
@@ -1399,27 +1399,9 @@
     "title": "Melissa Flox Bold Ad (preto/preto)",
     "priceOriginal": 249.9,
     "pricePromo": 124.9,
-    "sizes": "36, 37, 39/40",
+    "sizes": "36, 37",
     "reference": "38191",
     "imageFile": "38191-preto-preto"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Flox Unissex Ad (rosa Cameo Leitoso)",
-    "priceOriginal": 189.9,
-    "pricePromo": 94.9,
-    "sizes": "37",
-    "reference": "31909",
-    "imageFile": "31909-rosa-cameo-leitoso"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Flox Unissex Ad (bege)",
-    "priceOriginal": 189.9,
-    "pricePromo": 94.9,
-    "sizes": "37",
-    "reference": "31909",
-    "imageFile": "31909-bege"
   },
   {
     "category": "adulto",
@@ -1444,7 +1426,7 @@
     "title": "Melissa Glide Ad (bege)",
     "priceOriginal": 269.9,
     "pricePromo": 107.9,
-    "sizes": "36, 37, 38",
+    "sizes": "36, 37",
     "reference": "37867",
     "imageFile": "37867-bege"
   },
@@ -1795,7 +1777,7 @@
     "title": "Mini Melissa Cozy Sandal Bb (azul/branco)",
     "priceOriginal": 169.9,
     "pricePromo": 84.9,
-    "sizes": "17/18, 19, 25",
+    "sizes": "17/18, 25",
     "reference": "35686",
     "imageFile": "35686-azul-branco"
   },
@@ -1858,7 +1840,7 @@
     "title": "Mini Melissa Flox Inf (azul Perolado/lilas)",
     "priceOriginal": 169.9,
     "pricePromo": 84.9,
-    "sizes": "26/27, 29",
+    "sizes": "26/27",
     "reference": "31735",
     "imageFile": "31735-azul-perolado-lilas"
   },
@@ -1876,18 +1858,9 @@
     "title": "Mini Melissa Hip + Hello Kitty Bb (branco/branco)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "17/18, 20/21, 23/24",
+    "sizes": "17/18, 20/21",
     "reference": "37872",
     "imageFile": "37872-branco-branco"
-  },
-  {
-    "category": "bebe",
-    "title": "Mini Melissa Hip + Hello Kitty Bb (rosa/branco)",
-    "priceOriginal": 149.9,
-    "pricePromo": 74.9,
-    "sizes": "22",
-    "reference": "37872",
-    "imageFile": "37872-rosa-branco"
   },
   {
     "category": "bebe",
@@ -1954,19 +1927,10 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Joy Bb (lilas/rosa)",
-    "priceOriginal": 159.9,
-    "pricePromo": 79.9,
-    "sizes": "19",
-    "reference": "38084",
-    "imageFile": "38084-lilas-rosa"
-  },
-  {
-    "category": "bebe",
     "title": "Mini Melissa Joy Bb (rosa/amarelo)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "17/18, 22, 25",
+    "sizes": "22, 25",
     "reference": "38084",
     "imageFile": "38084-rosa-amarelo"
   },
@@ -1975,7 +1939,7 @@
     "title": "Mini Melissa Joy Bb (preto/laranja)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "19, 22, 25",
+    "sizes": "19, 25",
     "reference": "38084",
     "imageFile": "38084-preto-laranja"
   },
@@ -2029,7 +1993,7 @@
     "title": "Mini Melissa Joy Pets Bb (vermelho/bronze)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "17/18, 19, 22, 23/24, 25, 26/27, 28",
+    "sizes": "17/18, 19, 23/24, 25, 26/27, 28",
     "reference": "38034",
     "imageFile": "38034-vermelho-bronze"
   },
@@ -2128,7 +2092,7 @@
     "title": "Mini Melissa Lily Monster Bb (rosa)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "19, 22, 25, 28",
+    "sizes": "19, 22, 25",
     "reference": "38090",
     "imageFile": "38090-rosa"
   },
@@ -2326,7 +2290,7 @@
     "title": "Mini Melissa Rainbow Bb (rosa)",
     "priceOriginal": 169.9,
     "pricePromo": 84.9,
-    "sizes": "17/18, 20/21, 23/24, 25, 26/27",
+    "sizes": "17/18, 20/21, 25, 26/27",
     "reference": "38117",
     "imageFile": "38117-rosa"
   },
@@ -2362,7 +2326,7 @@
     "title": "Mini Melissa Solar + Disney Princess (bege Metalizado)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "26/27, 31",
+    "sizes": "31",
     "reference": "37917",
     "imageFile": "37917-bege-metalizado"
   },
@@ -2524,7 +2488,7 @@
     "title": "Mini Melissa Hip Ballerina Daisy Gar (vermelho/preto)",
     "priceOriginal": 139.9,
     "pricePromo": 69.9,
-    "sizes": "17/18, 20/21, 22, 26/27, 28",
+    "sizes": "20/21, 22, 26/27, 28",
     "reference": "38115",
     "imageFile": "38115-vermelho-preto"
   },
@@ -2686,7 +2650,7 @@
     "title": "Mini Melissa Ultragirl Colors Bb (rosa)",
     "priceOriginal": 139.9,
     "pricePromo": 55.9,
-    "sizes": "17/18, 20/21",
+    "sizes": "20/21",
     "reference": "37107",
     "imageFile": "37107-rosa"
   },
